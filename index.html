@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+</head>
+<body>
+    <header>
+        <h1>GADDAM GANESH BABU</h1>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h2>Hi I'm Ganesh Babu</h2>
+            <img src="../Pictures/Ganesh Babu image.jpg" alt="profile-Pitcture" width="200">
+            <p>A beginner web developer learning HTML, CSS, and JavaScript.</p>
+        </section>
+        <hr>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>HTML5</li>
+                <li>Javascript (Beginner)</li>
+                <li>Python (Basic)</li>
+                <li>SQL</li>
+            </ul>
+        </section>
+        <hr>
+
+        <section id="projects">
+            <h2>projects</h2>
+
+            <h3>1. Portfolio Website</h3>
+            <p>A simple portfolio created using pure HTML.</p>
+
+            <h3>2. Image Gallery</h3>
+            <p>Simple image gallery layout using HTML.</p>
+
+            <h3>3. Facebook Website</h3>
+            <p>Simple Facebook Website layout using HTML.</p>
+            <a href="https://www.linkedin.com/in/ganeshbabu1704/"target="_blank">My linkedin</a>
+
+            
+            
+        </section>
+        <hr>
+
+        <section id="Contact">
+            <h2>Contact Me</h2>
+
+             <form onsubmit="handleSubmit(event)">
+                <label>Your Name:</label>
+                <input type="text" id="name" placeholder="Ganesh Babu"required>
+
+                <br><br>
+
+                <label>Your Email:</label>
+                <input type="email" id="email" placeholder="gaddamg654@gmail.com"required>
+
+                <br><br>
+
+                <label>Message:</label><br>
+                <textarea id="message" rows="5" cols="30" placeholder="Hello.How Are You?"required></textarea>
+
+                <br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+    <hr>
+
+    <footer>
+        <p>@2025 Ganesh Babu - All rights reserved.</p>
+    </footer>
+
+     <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById("name").value;
+            alert("Thank you, " + name + "! Your message has been received.");
+        }
+    </script>
+
+</body>
+</html>
+
+        
